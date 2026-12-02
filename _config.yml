@@ -28,7 +28,7 @@ author:
   pronouns         : # example: "she/her"  
   bio              : "PhD student with focus on Robotics at Politecnico di Milano (Italy)."
   location         : "Milan (Italy)"
-  employer         : "Department of Mechanical Engineering, Politecnico di Milano"
+  employer         : "Department of Mechanical Engineering,\\ Politecnico di Milano"
   uri              : # URL
   email            : "arturo.giacobbe@polimi.it" 
 
