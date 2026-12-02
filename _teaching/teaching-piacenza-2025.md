@@ -4,7 +4,7 @@ collection: teaching
 type: "Master of Science course for Mechanical Engineering students"
 permalink: /teaching/robotics-for-manufacturing
 venue: "Politecnico di Milano, Piacenza Campus"
-date: Sept 2025 - Jan 2026
+date: 2025
 location: "Piacenza, Italy"
 ---
 
