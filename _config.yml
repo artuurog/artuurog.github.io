@@ -26,11 +26,11 @@ author:
   avatar           : "profile.png"
   name             : "Arturo Giacobbe"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "PhD student with focus on Robotics at Politecnico di Milano (Italy)."
+  location         : "Milan (Italy)"
+  employer         : "Department of Mechanical Engineering, Politecnico di Milano"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "arturo.giacobbe@polimi.it" 
 
   # Academic websites
   academia         : # URL
