@@ -5,7 +5,6 @@ category: Thesis
 permalink: /publication/master-thesis
 excerpt: 'A study on air bubble drag reduction inspired by penguins.'
 date: 2024-12-11
-venue: ''
 paperurl: 'https://hdl.handle.net/10589/231094'
 bibtexurl: '/files/master-thesis.bib'
 citation: 'Giacobbe, A. (2023). A bioinspired air lubrication system derived from penguin feathers. https://hdl.handle.net/10589/231094'
